@@ -1,0 +1,22 @@
+{
+	"projectId": "68bfe2c4002e6914eaba",
+	"endpoint": "https://syd.cloud.appwrite.io/v1",
+	"functions": [
+		{
+			"$id": "68c07243002872067f15",
+			"name": "fetch_feed_function",
+			"runtime": "node-22",
+			"specification": "s-2vcpu-4gb",
+			"execute": ["any"],
+			"events": [],
+			"scopes": ["users.read"],
+			"schedule": "",
+			"timeout": 15,
+			"enabled": true,
+			"logging": true,
+			"entrypoint": "src/main.js",
+			"commands": "npm install",
+			"path": "functions/fetch_feed_function"
+		}
+	]
+}
