@@ -13,7 +13,7 @@
 
 {@render children?.()}
 
-<div class="end-1 right-0 z-50 flex justify-end lg:fixed lg:bottom-0">
+<div class="fixed right-0 bottom-0 flex justify-end">
 	<a
 		href="https://github.com/TahaHameed23"
 		target="_blank"
